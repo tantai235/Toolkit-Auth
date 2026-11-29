@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T13:15:29.602826",
+  "updated_at": "2026-11-29T14:29:06.537878",
   "version": "2.0",
   "offline_admin": {
     "username": "tantai",
@@ -7294,6 +7294,36 @@
           "time": "2026-11-29T06:15:28+00:00",
           "source": "admin",
           "revision": 1795932928786861900
+        }
+      ],
+      "last_login": ""
+    },
+    {
+      "username": "trongle",
+      "customer_name": "trongle",
+      "phone": "",
+      "role": "Khách hàng",
+      "status": "active",
+      "expiry": "Vĩnh viễn",
+      "hwid": "",
+      "updated_at": "2026-11-29T14:29:05.045886",
+      "profile_revision": [
+        1795937345045886720,
+        "48ce01fb95a64defb14bee32d5e5d53a"
+      ],
+      "pin": "pbkdf2_sha256$600000$3e87403c00740aa46506163ed25fd8f3$55892ee343bd7f507d4ffe60e55aba01506120998e395c8ba463667fb1d7a925",
+      "password_revision": [
+        1795937345217777600,
+        "689aa4e8854148ce93234ad3112df204"
+      ],
+      "password_events": [
+        {
+          "id": "689aa4e8854148ce93234ad3112df204",
+          "username": "trongle",
+          "computer": "UserPassManager",
+          "time": "2026-11-29T07:29:05+00:00",
+          "source": "admin",
+          "revision": 1795937345217777600
         }
       ],
       "last_login": ""
