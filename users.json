@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T15:19:01.931358",
+  "updated_at": "2026-11-30T17:45:44.508779",
   "version": "2.0",
   "offline_admin": {
     "username": "tantai",
@@ -7444,6 +7444,36 @@
           "time": "2026-11-30T08:14:30+00:00",
           "source": "admin",
           "revision": 1796026470053420900
+        }
+      ],
+      "last_login": ""
+    },
+    {
+      "username": "Anhnhoem123",
+      "customer_name": "Anhnhoem123",
+      "phone": "",
+      "role": "Khách hàng",
+      "status": "active",
+      "expiry": "Vĩnh viễn",
+      "hwid": "",
+      "updated_at": "2026-11-30T17:45:42.433957",
+      "profile_revision": [
+        1796035542433957888,
+        "f86617a67cbf43feae6d1d6810a346c3"
+      ],
+      "pin": "pbkdf2_sha256$600000$34dbba86812b199ff0c96f61929cd0b1$03c36eb293658a786a2ee087f2a93291577b9eeae9a42bad3b86bf9c3d870f7d",
+      "password_revision": [
+        1796035542605721200,
+        "864e0438722746ada2e53cffa1a7fb4e"
+      ],
+      "password_events": [
+        {
+          "id": "864e0438722746ada2e53cffa1a7fb4e",
+          "username": "Anhnhoem123",
+          "computer": "UserPassManager",
+          "time": "2026-11-30T10:45:42+00:00",
+          "source": "admin",
+          "revision": 1796035542605721200
         }
       ],
       "last_login": ""
