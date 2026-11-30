@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T14:29:06.537878",
+  "updated_at": "2026-11-30T15:18:29.436242",
   "version": "2.0",
   "offline_admin": {
     "username": "tantai",
@@ -7324,6 +7324,126 @@
           "time": "2026-11-29T07:29:05+00:00",
           "source": "admin",
           "revision": 1795937345217777600
+        }
+      ],
+      "last_login": ""
+    },
+    {
+      "username": "thanhnguyen.270498@gmail.com",
+      "customer_name": "thanhnguyen.270498@gmail.com",
+      "phone": "",
+      "role": "Khách hàng",
+      "status": "active",
+      "expiry": "Vĩnh viễn",
+      "hwid": "",
+      "updated_at": "2026-11-29T16:40:24.185506",
+      "profile_revision": [
+        1795945224185506816,
+        "3ea0e77a2ca440da9a18763c2d5c20fe"
+      ],
+      "pin": "pbkdf2_sha256$600000$bb3857920a97741679d6dead35ab24db$d16eb8f8d17f99e65ec169970faea0c42274885bb9401bcf3ceff78ef5bc5a2d",
+      "password_revision": [
+        1795945224357612400,
+        "10ac1e724f9d483fb2be3db023d7956f"
+      ],
+      "password_events": [
+        {
+          "id": "10ac1e724f9d483fb2be3db023d7956f",
+          "username": "thanhnguyen.270498@gmail.com",
+          "computer": "UserPassManager",
+          "time": "2026-11-29T09:40:24+00:00",
+          "source": "admin",
+          "revision": 1795945224357612400
+        }
+      ],
+      "last_login": ""
+    },
+    {
+      "username": "vitinhthanhsang365@gmail.com",
+      "customer_name": "vitinhthanhsang365@gmail.com",
+      "phone": "",
+      "role": "Khách hàng",
+      "status": "active",
+      "expiry": "Vĩnh viễn",
+      "hwid": "",
+      "updated_at": "2026-11-30T15:13:30.564560",
+      "profile_revision": [
+        1796026410564560128,
+        "c7b2f49b7cbc452985ba9aebfa33dd30"
+      ],
+      "pin": "pbkdf2_sha256$600000$f3a6f6810a3544de8281b062ea5f4416$1d16366c4adebcd77bb7988436e7325882605a1b8543f530b52bae385cf637f8",
+      "password_revision": [
+        1796026410745546100,
+        "3b923a0308764705b1a3cde8ab83bd14"
+      ],
+      "password_events": [
+        {
+          "id": "3b923a0308764705b1a3cde8ab83bd14",
+          "username": "vitinhthanhsang365@gmail.com",
+          "computer": "UserPassManager",
+          "time": "2026-11-30T08:13:30+00:00",
+          "source": "admin",
+          "revision": 1796026410745546100
+        }
+      ],
+      "last_login": ""
+    },
+    {
+      "username": "mIo2026",
+      "customer_name": "mIo2026",
+      "phone": "",
+      "role": "Khách hàng",
+      "status": "active",
+      "expiry": "Vĩnh viễn",
+      "hwid": "",
+      "updated_at": "2026-11-30T15:14:04.573761",
+      "profile_revision": [
+        1796026444573761536,
+        "6c62734dcaf04bd493d62aefe561969c"
+      ],
+      "pin": "pbkdf2_sha256$600000$b1ee2809525791d0d6a59eb978f5d6ff$4be88ca3a725defa67ff800f6abaeb4094107c8ae793a45961e241e0fee21266",
+      "password_revision": [
+        1796026444756935500,
+        "52b7937080ec4dc2bc2a9f605fc78975"
+      ],
+      "password_events": [
+        {
+          "id": "52b7937080ec4dc2bc2a9f605fc78975",
+          "username": "mIo2026",
+          "computer": "UserPassManager",
+          "time": "2026-11-30T08:14:04+00:00",
+          "source": "admin",
+          "revision": 1796026444756935500
+        }
+      ],
+      "last_login": ""
+    },
+    {
+      "username": "truongan2019",
+      "customer_name": "truongan2019",
+      "phone": "",
+      "role": "Khách hàng",
+      "status": "active",
+      "expiry": "Vĩnh viễn",
+      "hwid": "",
+      "updated_at": "2026-11-30T15:14:29.870488",
+      "profile_revision": [
+        1796026469870488576,
+        "05d9a48757364bd1ad1e4228be89bb8d"
+      ],
+      "pin": "pbkdf2_sha256$600000$53e2a91f717b4dd12d8740e395340cd6$267e2b02fdeaf6528f2b3a65b7dd9b73ca5700284a3c1bce368a12e5602f00ac",
+      "password_revision": [
+        1796026470053420900,
+        "79df0aca06e04cd7b41a7dc76e3ee619"
+      ],
+      "password_events": [
+        {
+          "id": "79df0aca06e04cd7b41a7dc76e3ee619",
+          "username": "truongan2019",
+          "computer": "UserPassManager",
+          "time": "2026-11-30T08:14:30+00:00",
+          "source": "admin",
+          "revision": 1796026470053420900
         }
       ],
       "last_login": ""
