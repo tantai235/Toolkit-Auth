@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T09:07:16.508850",
+  "updated_at": "2026-12-02T09:53:42.892634",
   "version": "2.0",
   "offline_admin": {
     "username": "tantai",
@@ -7534,6 +7534,36 @@
           "time": "2026-12-02T02:07:15+00:00",
           "source": "admin",
           "revision": 1796177235064822100
+        }
+      ],
+      "last_login": ""
+    },
+    {
+      "username": "danhdung",
+      "customer_name": "danhdung",
+      "phone": "",
+      "role": "Khách hàng",
+      "status": "active",
+      "expiry": "Vĩnh viễn",
+      "hwid": "",
+      "updated_at": "2026-12-02T09:53:41.271773",
+      "profile_revision": [
+        1796180021271773696,
+        "ddb2d3572f4e4f6fb4ee86f2b9e66513"
+      ],
+      "pin": "pbkdf2_sha256$600000$9f13ff0adbc92f3324734495bde306fc$15c53d3c2c2cd1cf32a235730fae2ac7f726aaa578abbd615fc46dcf7a0da246",
+      "password_revision": [
+        1796180021444833900,
+        "c515f23b20094f0ebbc2ce449a45761f"
+      ],
+      "password_events": [
+        {
+          "id": "c515f23b20094f0ebbc2ce449a45761f",
+          "username": "danhdung",
+          "computer": "UserPassManager",
+          "time": "2026-12-02T02:53:41+00:00",
+          "source": "admin",
+          "revision": 1796180021444833900
         }
       ],
       "last_login": ""
