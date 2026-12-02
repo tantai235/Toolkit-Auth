@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T09:56:27.424999",
+  "updated_at": "2026-12-02T10:17:43.208490",
   "version": "2.0",
   "offline_admin": {
     "username": "tantai",
@@ -7564,6 +7564,36 @@
           "time": "2026-12-02T02:56:26+00:00",
           "source": "admin",
           "revision": 1796180186145124400
+        }
+      ],
+      "last_login": ""
+    },
+    {
+      "username": "khoatd0507@gmail.com",
+      "customer_name": "khoatd0507@gmail.com",
+      "phone": "",
+      "role": "Khách hàng",
+      "status": "active",
+      "expiry": "Vĩnh viễn",
+      "hwid": "",
+      "updated_at": "2026-12-02T10:17:41.980256",
+      "profile_revision": [
+        1796181461980256256,
+        "ba075608b891458fbbbf16f571338a5a"
+      ],
+      "pin": "pbkdf2_sha256$600000$bbb3704b8dad211e0c7f14a9134d4a91$adcbbaa910230c822dd638e7d47855bfa30b6095c81ceb8956eb1b2e11502e0e",
+      "password_revision": [
+        1796181462150562000,
+        "3420c34033cb4c428f1a248c72d0507c"
+      ],
+      "password_events": [
+        {
+          "id": "3420c34033cb4c428f1a248c72d0507c",
+          "username": "khoatd0507@gmail.com",
+          "computer": "UserPassManager",
+          "time": "2026-12-02T03:17:42+00:00",
+          "source": "admin",
+          "revision": 1796181462150562000
         }
       ],
       "last_login": ""
