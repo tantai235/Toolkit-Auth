@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T16:11:07.375509",
+  "updated_at": "2026-12-03T12:05:14.472143",
   "version": "2.0",
   "offline_admin": {
     "username": "tantai",
@@ -7654,6 +7654,36 @@
           "time": "2026-12-02T09:11:06+00:00",
           "source": "admin",
           "revision": 1796202666497694400
+        }
+      ],
+      "last_login": ""
+    },
+    {
+      "username": "laptopbienhoa.vn",
+      "customer_name": "laptopbienhoa.vn",
+      "phone": "",
+      "role": "Khách hàng",
+      "status": "active",
+      "expiry": "Vĩnh viễn",
+      "hwid": "",
+      "updated_at": "2026-12-03T12:05:13.161039",
+      "profile_revision": [
+        1796274313161039872,
+        "e16b732323d94f2d98836e145485b8a4"
+      ],
+      "pin": "pbkdf2_sha256$600000$46d9d568b4b07cbc1e48c70986322fd4$0fd90978f80cb66957abc380824c42eb651ff93e76932ce8184ac9f4c44fafb9",
+      "password_revision": [
+        1796274313334311800,
+        "573ecf52d4b94c8f807143913da1e7f7"
+      ],
+      "password_events": [
+        {
+          "id": "573ecf52d4b94c8f807143913da1e7f7",
+          "username": "laptopbienhoa.vn",
+          "computer": "UserPassManager",
+          "time": "2026-12-03T05:05:13+00:00",
+          "source": "admin",
+          "revision": 1796274313334311800
         }
       ],
       "last_login": ""
