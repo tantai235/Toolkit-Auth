@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T17:32:23.330445",
+  "updated_at": "2026-12-04T13:26:13.949398",
   "version": "2.0",
   "offline_admin": {
     "username": "tantai",
@@ -7714,6 +7714,36 @@
           "time": "2026-12-03T10:32:22+00:00",
           "source": "admin",
           "revision": 1796293942507383600
+        }
+      ],
+      "last_login": ""
+    },
+    {
+      "username": "tbgpulop",
+      "customer_name": "tbgpulop",
+      "phone": "",
+      "role": "Khách hàng",
+      "status": "active",
+      "expiry": "Vĩnh viễn",
+      "hwid": "",
+      "updated_at": "2026-12-04T13:26:12.187735",
+      "profile_revision": [
+        1796365572187735296,
+        "0a3c7cc3af034af69d6717eed7b49bef"
+      ],
+      "pin": "pbkdf2_sha256$600000$b644fa183974db8036cb81ae2fc7f03e$36ed9688370ed0b94d9c294869a1093dc414d9a3e171d9dc8b37ebe53677d69b",
+      "password_revision": [
+        1796365572384530800,
+        "44f4ae9b858e4304b83028e965c2e9c3"
+      ],
+      "password_events": [
+        {
+          "id": "44f4ae9b858e4304b83028e965c2e9c3",
+          "username": "tbgpulop",
+          "computer": "UserPassManager",
+          "time": "2026-12-04T06:26:12+00:00",
+          "source": "admin",
+          "revision": 1796365572384530800
         }
       ],
       "last_login": ""
