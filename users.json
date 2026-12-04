@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T13:26:13.949398",
+  "updated_at": "2026-12-04T15:02:08.596745",
   "version": "2.0",
   "offline_admin": {
     "username": "tantai",
@@ -7744,6 +7744,36 @@
           "time": "2026-12-04T06:26:12+00:00",
           "source": "admin",
           "revision": 1796365572384530800
+        }
+      ],
+      "last_login": ""
+    },
+    {
+      "username": "0985540090",
+      "customer_name": "0985540090",
+      "phone": "",
+      "role": "Khách hàng",
+      "status": "active",
+      "expiry": "Vĩnh viễn",
+      "hwid": "",
+      "updated_at": "2026-12-04T15:02:07.153969",
+      "profile_revision": [
+        1796371327153969408,
+        "91646c6574d94d688335e4b2492bfbf9"
+      ],
+      "pin": "pbkdf2_sha256$600000$09354663c236d2f9328f3db004b6a59a$380b191f07fdfdfe456ec8a425660b221ac6ec459102315d115f065f9f12f914",
+      "password_revision": [
+        1796371327364894900,
+        "5d49693bcbb84b638ddf2dad722f6372"
+      ],
+      "password_events": [
+        {
+          "id": "5d49693bcbb84b638ddf2dad722f6372",
+          "username": "0985540090",
+          "computer": "UserPassManager",
+          "time": "2026-12-04T08:02:07+00:00",
+          "source": "admin",
+          "revision": 1796371327364894900
         }
       ],
       "last_login": ""
