@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T23:00:38.404024",
+  "updated_at": "2026-12-05T23:01:01.167365",
   "version": "2.0",
   "offline_admin": {
     "username": "tantai",
@@ -7777,6 +7777,36 @@
         }
       ],
       "last_login": ""
+    },
+    {
+      "username": "huy260698",
+      "customer_name": "huy260698",
+      "phone": "",
+      "role": "Khách hàng",
+      "status": "active",
+      "expiry": "Vĩnh viễn",
+      "hwid": "",
+      "updated_at": "2026-12-05T23:00:59.725013",
+      "profile_revision": [
+        1796486459725013504,
+        "7df3ede8819345a0ac5af07c2347b3e0"
+      ],
+      "pin": "pbkdf2_sha256$600000$bc5cb627ff4cff01655543215b1ad29b$1a6292d8accd002d0615978f9d97a817c9941ce1b24bcbc0fc9ec22eb54d6c77",
+      "password_revision": [
+        1796486459933112300,
+        "4c604cca650d4be48f11c2fe5f61bb4a"
+      ],
+      "password_events": [
+        {
+          "id": "4c604cca650d4be48f11c2fe5f61bb4a",
+          "username": "huy260698",
+          "computer": "UserPassManager",
+          "time": "2026-12-05T16:00:59+00:00",
+          "source": "admin",
+          "revision": 1796486459933112300
+        }
+      ],
+      "last_login": ""
     }
   ],
   "banned_hwids": [
@@ -7784,7 +7814,6 @@
     "ABD4-6A61-D2B6-E17B"
   ],
   "deleted_users": [
-    "anhnhoem123",
-    "huy260698"
+    "anhnhoem123"
   ]
 }
